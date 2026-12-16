@@ -8,12 +8,12 @@ description: >
 metadata:
   version: "1.0.0"
   license: "MIT"
-  repository: "https://github.com/lyh-123283/paper-deck-toolkit"
+  repository: "https://github.com/Lyn-Linyanhe/paper-deck-toolkit"
 ---
 
 # 论文讲解 PPT
 
-脚本管线，不是模板。仓库：`https://github.com/lyh-123283/paper-deck-toolkit`
+脚本管线，不是模板。仓库：`https://github.com/Lyn-Linyanhe/paper-deck-toolkit`
 （首次使用前先 `git clone` 到本地，下文 `$KIT` 指该目录。）
 
 ## 先判断：这个任务适合用本 skill 吗
