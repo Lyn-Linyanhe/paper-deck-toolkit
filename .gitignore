@@ -1,0 +1,18 @@
+# 生成的项目目录（在工具包同级建出来的）
+*_论文讲解_*/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 渲染与检查产物（不进版本库）
+07_验收/_render/
+07_验收/pages/
+*.pdf
+~$*.pptx
+
+# 系统
+.DS_Store
+Thumbs.db

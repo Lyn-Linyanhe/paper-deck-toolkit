@@ -1,0 +1,11 @@
+# 依赖：pip install -r requirements.txt
+python-pptx>=0.6.23
+pymupdf>=1.24
+lxml>=4.9
+Pillow>=10.0
+
+# 另外需要 LibreOffice（不是 pip 包），用于把 pptx 渲染成 PDF 做视觉检查：
+#   Windows  https://libreoffice.org/download/
+#   macOS    brew install --cask libreoffice
+#   Ubuntu   sudo apt install libreoffice
+# 装完确认 `soffice --version` 能跑；不在默认位置时用 --soffice <路径> 或设 SOFFICE_BIN。
